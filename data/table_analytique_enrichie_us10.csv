@@ -1,0 +1,81 @@
+﻿REF_DATE,GEO,Age group,Sex,ci_high_number,ci_high_percent,ci_low_number,ci_low_percent,val_number,val_percent,STATUS,PERIOD_COVID,is_post_2022_methodology,PERIOD_SURVEY,vieillissement_pct,medecins_100k,revenu_median,ruralite_pct
+2015,Alberta,"Total, 12 years and over",Both sexes,2819500.0,81.9,2715400.0,79.1,2767400.0,80.5,aucun,Avant 2020 (Pre-COVID),0,Ancienne méthodologie (2015-2021),11.61,125.61,93100.0,
+2015,British Columbia,"Total, 12 years and over",Both sexes,3372900.0,85.2,3256700.0,82.4,3314800.0,83.8,aucun,Avant 2020 (Pre-COVID),0,Ancienne méthodologie (2015-2021),17.06,122.8,67600.0,
+2015,Manitoba,"Total, 12 years and over",Both sexes,856600.0,84.0,810300.0,79.5,833500.0,81.8,aucun,Avant 2020 (Pre-COVID),0,Ancienne méthodologie (2015-2021),14.8,107.14,70600.0,
+2015,New Brunswick,"Total, 12 years and over",Both sexes,593900.0,92.7,569400.0,88.9,581700.0,90.8,aucun,Avant 2020 (Pre-COVID),0,Ancienne méthodologie (2015-2021),18.94,120.39,63800.0,
+2015,Newfoundland and Labrador,"Total, 12 years and over",Both sexes,411900.0,90.3,391700.0,85.8,401800.0,88.1,aucun,Avant 2020 (Pre-COVID),0,Ancienne méthodologie (2015-2021),18.21,126.05,68500.0,
+2015,Nova Scotia,"Total, 12 years and over",Both sexes,731400.0,90.4,702600.0,86.9,717000.0,88.7,aucun,Avant 2020 (Pre-COVID),0,Ancienne méthodologie (2015-2021),18.92,132.38,60700.0,
+2015,Ontario,"Total, 12 years and over",Both sexes,10407800.0,90.5,10186400.0,88.8,10297100.0,89.6,aucun,Avant 2020 (Pre-COVID),0,Ancienne méthodologie (2015-2021),15.96,109.98,74200.0,
+2015,Prince Edward Island,"Total, 12 years and over",Both sexes,114100.0,91.1,108100.0,86.3,111100.0,88.7,aucun,Avant 2020 (Pre-COVID),0,Ancienne méthodologie (2015-2021),18.53,101.63,65300.0,
+2015,Quebec,"Total, 12 years and over",Both sexes,5159400.0,73.5,4972700.0,70.9,5066000.0,72.2,aucun,Avant 2020 (Pre-COVID),0,Ancienne méthodologie (2015-2021),17.48,118.68,61400.0,
+2015,Saskatchewan,"Total, 12 years and over",Both sexes,743300.0,83.4,699000.0,78.5,721200.0,80.9,aucun,Avant 2020 (Pre-COVID),0,Ancienne méthodologie (2015-2021),14.77,110.94,77600.0,
+2016,Alberta,"Total, 12 years and over",Both sexes,2927800.0,83.3,2831900.0,80.6,2880200.0,82.0,aucun,Avant 2020 (Pre-COVID),0,Ancienne méthodologie (2015-2021),11.97,126.8,89100.0,16.4
+2016,British Columbia,"Total, 12 years and over",Both sexes,3408700.0,84.3,3307800.0,81.8,3356900.0,83.1,aucun,Avant 2020 (Pre-COVID),0,Ancienne méthodologie (2015-2021),17.39,127.31,68900.0,13.6
+2016,Manitoba,"Total, 12 years and over",Both sexes,895100.0,86.5,857000.0,82.8,878600.0,84.7,aucun,Avant 2020 (Pre-COVID),0,Ancienne méthodologie (2015-2021),14.95,108.28,71400.0,26.8
+2016,New Brunswick,"Total, 12 years and over",Both sexes,587800.0,92.2,559900.0,88.0,575400.0,90.3,aucun,Avant 2020 (Pre-COVID),0,Ancienne méthodologie (2015-2021),19.53,125.77,62400.0,51.0
+2016,Newfoundland and Labrador,"Total, 12 years and over",Both sexes,418800.0,91.7,403000.0,88.2,412000.0,90.1,aucun,Avant 2020 (Pre-COVID),0,Ancienne méthodologie (2015-2021),18.93,128.78,70500.0,41.9
+2016,Nova Scotia,"Total, 12 years and over",Both sexes,735100.0,91.2,708300.0,87.9,723000.0,89.7,aucun,Avant 2020 (Pre-COVID),0,Ancienne méthodologie (2015-2021),19.42,128.85,62200.0,42.6
+2016,Ontario,"Total, 12 years and over",Both sexes,10687400.0,91.1,10473100.0,89.4,10582300.0,90.3,aucun,Avant 2020 (Pre-COVID),0,Ancienne méthodologie (2015-2021),16.29,111.1,73700.0,13.8
+2016,Prince Edward Island,"Total, 12 years and over",Both sexes,114800.0,91.4,109000.0,86.6,112400.0,89.2,aucun,Avant 2020 (Pre-COVID),0,Ancienne méthodologie (2015-2021),18.96,103.48,62400.0,54.9
+2016,Quebec,"Total, 12 years and over",Both sexes,5331700.0,75.5,5160500.0,73.1,5246400.0,74.4,aucun,Avant 2020 (Pre-COVID),0,Ancienne méthodologie (2015-2021),17.95,119.43,61900.0,19.5
+2016,Saskatchewan,"Total, 12 years and over",Both sexes,749000.0,83.4,707400.0,78.9,728900.0,81.3,aucun,Avant 2020 (Pre-COVID),0,Ancienne méthodologie (2015-2021),14.92,109.29,77000.0,33.2
+2017,Alberta,"Total, 12 years and over",Both sexes,3010400.0,84.8,2918600.0,82.3,2967700.0,83.6,aucun,Avant 2020 (Pre-COVID),0,Ancienne méthodologie (2015-2021),12.37,130.37,88500.0,
+2017,British Columbia,"Total, 12 years and over",Both sexes,3399100.0,83.1,3292300.0,80.5,3349700.0,81.8,aucun,Avant 2020 (Pre-COVID),0,Ancienne méthodologie (2015-2021),17.78,129.14,74000.0,
+2017,Manitoba,"Total, 12 years and over",Both sexes,907000.0,86.1,863500.0,82.0,884600.0,84.2,aucun,Avant 2020 (Pre-COVID),0,Ancienne méthodologie (2015-2021),15.14,110.96,72600.0,
+2017,New Brunswick,"Total, 12 years and over",Both sexes,612700.0,95.0,592400.0,91.7,603200.0,93.6,aucun,Avant 2020 (Pre-COVID),0,Ancienne méthodologie (2015-2021),20.14,128.86,63700.0,
+2017,Newfoundland and Labrador,"Total, 12 years and over",Both sexes,412800.0,89.7,392200.0,85.1,402900.0,87.6,aucun,Avant 2020 (Pre-COVID),0,Ancienne méthodologie (2015-2021),19.72,137.43,66900.0,
+2017,Nova Scotia,"Total, 12 years and over",Both sexes,720300.0,88.7,688400.0,84.8,706400.0,86.9,aucun,Avant 2020 (Pre-COVID),0,Ancienne méthodologie (2015-2021),19.89,129.5,61800.0,
+2017,Ontario,"Total, 12 years and over",Both sexes,10849700.0,90.6,10635200.0,89.0,10739200.0,89.8,aucun,Avant 2020 (Pre-COVID),0,Ancienne méthodologie (2015-2021),16.61,114.27,75700.0,
+2017,Prince Edward Island,"Total, 12 years and over",Both sexes,109700.0,86.1,102300.0,80.4,106100.0,83.4,aucun,Avant 2020 (Pre-COVID),0,Ancienne méthodologie (2015-2021),19.23,105.52,61400.0,
+2017,Quebec,"Total, 12 years and over",Both sexes,5613100.0,78.8,5453800.0,76.6,5536200.0,77.7,aucun,Avant 2020 (Pre-COVID),0,Ancienne méthodologie (2015-2021),18.37,123.0,63200.0,
+2017,Saskatchewan,"Total, 12 years and over",Both sexes,758200.0,83.0,712300.0,77.9,734400.0,80.6,aucun,Avant 2020 (Pre-COVID),0,Ancienne méthodologie (2015-2021),15.16,114.96,77100.0,
+2018,Alberta,"Total, 12 years and over",Both sexes,3063200.0,85.0,2968000.0,82.4,3013500.0,83.7,aucun,Avant 2020 (Pre-COVID),0,Ancienne méthodologie (2015-2021),12.78,127.87,87000.0,
+2018,British Columbia,"Total, 12 years and over",Both sexes,3473800.0,83.6,3359200.0,80.8,3418300.0,82.2,aucun,Avant 2020 (Pre-COVID),0,Ancienne méthodologie (2015-2021),18.13,133.86,71200.0,
+2018,Manitoba,"Total, 12 years and over",Both sexes,912000.0,85.6,863800.0,81.2,887700.0,83.5,aucun,Avant 2020 (Pre-COVID),0,Ancienne méthodologie (2015-2021),15.38,110.0,71300.0,
+2018,New Brunswick,"Total, 12 years and over",Both sexes,597100.0,92.2,570600.0,88.1,583600.0,90.3,aucun,Avant 2020 (Pre-COVID),0,Ancienne méthodologie (2015-2021),20.75,133.16,64200.0,
+2018,Newfoundland and Labrador,"Total, 12 years and over",Both sexes,406900.0,88.6,384800.0,83.7,395600.0,86.3,aucun,Avant 2020 (Pre-COVID),0,Ancienne méthodologie (2015-2021),20.64,137.02,67900.0,
+2018,Nova Scotia,"Total, 12 years and over",Both sexes,721100.0,87.5,689900.0,83.5,705800.0,85.6,aucun,Avant 2020 (Pre-COVID),0,Ancienne méthodologie (2015-2021),20.34,134.29,61600.0,
+2018,Ontario,"Total, 12 years and over",Both sexes,11167400.0,91.2,10944300.0,89.4,11057500.0,90.3,aucun,Avant 2020 (Pre-COVID),0,Ancienne méthodologie (2015-2021),16.87,117.36,77900.0,
+2018,Prince Edward Island,"Total, 12 years and over",Both sexes,109700.0,84.2,101900.0,78.1,105600.0,81.4,aucun,Avant 2020 (Pre-COVID),0,Ancienne méthodologie (2015-2021),19.54,114.28,66600.0,
+2018,Quebec,"Total, 12 years and over",Both sexes,5777500.0,80.5,5604700.0,78.2,5691200.0,79.4,aucun,Avant 2020 (Pre-COVID),0,Ancienne méthodologie (2015-2021),18.73,122.71,63000.0,
+2018,Saskatchewan,"Total, 12 years and over",Both sexes,774400.0,84.3,732300.0,79.6,754000.0,82.1,aucun,Avant 2020 (Pre-COVID),0,Ancienne méthodologie (2015-2021),15.48,114.08,74800.0,
+2019,Alberta,"Total, 12 years and over",Both sexes,3160100.0,86.4,3059000.0,83.7,3109000.0,85.1,aucun,Avant 2020 (Pre-COVID),0,Ancienne méthodologie (2015-2021),13.26,128.55,85300.0,
+2019,British Columbia,"Total, 12 years and over",Both sexes,3520400.0,83.6,3407200.0,80.9,3464500.0,82.3,aucun,Avant 2020 (Pre-COVID),0,Ancienne méthodologie (2015-2021),18.5,130.83,72800.0,
+2019,Manitoba,"Total, 12 years and over",Both sexes,929300.0,86.4,879500.0,81.8,903700.0,84.2,aucun,Avant 2020 (Pre-COVID),0,Ancienne méthodologie (2015-2021),15.71,108.83,70600.0,
+2019,New Brunswick,"Total, 12 years and over",Both sexes,596600.0,91.3,574900.0,88.0,586000.0,89.8,aucun,Avant 2020 (Pre-COVID),0,Ancienne méthodologie (2015-2021),21.34,136.1,64100.0,
+2019,Newfoundland and Labrador,"Total, 12 years and over",Both sexes,405900.0,89.5,387400.0,85.2,397800.0,87.5,aucun,Avant 2020 (Pre-COVID),0,Ancienne méthodologie (2015-2021),21.56,131.15,63900.0,
+2019,Nova Scotia,"Total, 12 years and over",Both sexes,726800.0,87.6,691800.0,83.4,711000.0,85.6,aucun,Avant 2020 (Pre-COVID),0,Ancienne méthodologie (2015-2021),20.77,132.71,62200.0,
+2019,Ontario,"Total, 12 years and over",Both sexes,11412000.0,91.3,11222700.0,89.8,11309700.0,90.6,aucun,Avant 2020 (Pre-COVID),0,Ancienne méthodologie (2015-2021),17.17,115.71,76100.0,
+2019,Prince Edward Island,"Total, 12 years and over",Both sexes,116500.0,87.8,108600.0,81.8,112900.0,85.1,aucun,Avant 2020 (Pre-COVID),0,Ancienne méthodologie (2015-2021),19.82,112.97,67400.0,
+2019,Quebec,"Total, 12 years and over",Both sexes,5738000.0,79.7,5565300.0,77.3,5654900.0,78.5,aucun,Avant 2020 (Pre-COVID),0,Ancienne méthodologie (2015-2021),19.13,127.15,64700.0,
+2019,Saskatchewan,"Total, 12 years and over",Both sexes,785100.0,85.0,743300.0,80.4,765300.0,82.8,aucun,Avant 2020 (Pre-COVID),0,Ancienne méthodologie (2015-2021),15.92,117.07,74400.0,
+2020,Alberta,"Total, 12 years and over",Both sexes,3192000.0,87.0,3062700.0,83.5,3123300.0,85.3,aucun,2020-2021 (Pandémie),0,Ancienne méthodologie (2015-2021),13.77,124.7,88100.0,
+2020,British Columbia,"Total, 12 years and over",Both sexes,3661700.0,82.8,3492700.0,79.0,3576200.0,80.9,aucun,2020-2021 (Pandémie),0,Ancienne méthodologie (2015-2021),18.98,133.0,77800.0,
+2020,Manitoba,"Total, 12 years and over",Both sexes,943800.0,86.8,885800.0,81.4,918400.0,84.3,aucun,2020-2021 (Pandémie),0,Ancienne méthodologie (2015-2021),16.12,108.25,73300.0,
+2020,New Brunswick,"Total, 12 years and over",Both sexes,620100.0,92.8,586900.0,87.8,603700.0,90.6,aucun,2020-2021 (Pandémie),0,Ancienne méthodologie (2015-2021),21.99,136.83,66400.0,
+2020,Newfoundland and Labrador,"Total, 12 years and over",Both sexes,412400.0,89.8,381700.0,83.0,398000.0,86.7,aucun,2020-2021 (Pandémie),0,Ancienne méthodologie (2015-2021),22.49,129.82,67300.0,
+2020,Nova Scotia,"Total, 12 years and over",Both sexes,752300.0,90.2,711200.0,84.9,737200.0,87.8,aucun,2020-2021 (Pandémie),0,Ancienne méthodologie (2015-2021),21.25,137.99,66300.0,
+2020,Ontario,"Total, 12 years and over",Both sexes,11559100.0,91.5,11323700.0,89.6,11441400.0,90.6,aucun,2020-2021 (Pandémie),0,Ancienne méthodologie (2015-2021),17.53,115.09,81700.0,
+2020,Prince Edward Island,"Total, 12 years and over",Both sexes,117900.0,86.2,104400.0,76.3,112300.0,81.8,aucun,2020-2021 (Pandémie),0,Ancienne méthodologie (2015-2021),20.1,109.93,69200.0,
+2020,Quebec,"Total, 12 years and over",Both sexes,5953900.0,82.2,5717300.0,79.0,5843500.0,80.6,aucun,2020-2021 (Pandémie),0,Ancienne méthodologie (2015-2021),19.57,129.78,69500.0,
+2020,Saskatchewan,"Total, 12 years and over",Both sexes,796400.0,85.5,747000.0,80.0,769400.0,82.9,aucun,2020-2021 (Pandémie),0,Ancienne méthodologie (2015-2021),16.46,120.53,78300.0,
+2021,Alberta,"Total, 12 years and over",Both sexes,3263200.0,88.6,3163900.0,85.9,3217800.0,87.3,aucun,2020-2021 (Pandémie),0,Ancienne méthodologie (2015-2021),14.35,122.37,84400.0,15.25
+2021,British Columbia,"Total, 12 years and over",Both sexes,3781100.0,84.5,3635400.0,81.4,3710800.0,83.0,aucun,2020-2021 (Pandémie),0,Ancienne méthodologie (2015-2021),19.48,136.19,77000.0,12.7
+2021,Manitoba,"Total, 12 years and over",Both sexes,957200.0,87.6,921200.0,84.2,940400.0,86.0,aucun,2020-2021 (Pandémie),0,Ancienne méthodologie (2015-2021),16.48,108.12,73000.0,25.25
+2021,New Brunswick,"Total, 12 years and over",Both sexes,615300.0,91.3,593600.0,88.1,604100.0,89.8,aucun,2020-2021 (Pandémie),0,Ancienne méthodologie (2015-2021),22.59,139.48,68100.0,49.06
+2021,Newfoundland and Labrador,"Total, 12 years and over",Both sexes,409400.0,89.1,394100.0,85.8,401700.0,87.5,aucun,2020-2021 (Pandémie),0,Ancienne méthodologie (2015-2021),23.38,131.86,68900.0,39.97
+2021,Nova Scotia,"Total, 12 years and over",Both sexes,747500.0,88.0,715400.0,84.4,732600.0,86.3,aucun,2020-2021 (Pandémie),0,Ancienne méthodologie (2015-2021),21.78,137.41,66700.0,41.14
+2021,Ontario,"Total, 12 years and over",Both sexes,11574600.0,90.7,11328700.0,88.7,11452900.0,89.7,aucun,2020-2021 (Pandémie),0,Ancienne méthodologie (2015-2021),18.0,116.02,82000.0,13.28
+2021,Prince Edward Island,"Total, 12 years and over",Both sexes,116300.0,83.2,108300.0,77.6,112600.0,80.5,aucun,2020-2021 (Pandémie),0,Ancienne méthodologie (2015-2021),20.53,114.72,70200.0,54.01
+2021,Quebec,"Total, 12 years and over",Both sexes,5824500.0,79.9,5613000.0,76.9,5720000.0,78.4,aucun,2020-2021 (Pandémie),0,Ancienne méthodologie (2015-2021),20.15,132.22,69400.0,18.99
+2021,Saskatchewan,"Total, 12 years and over",Both sexes,793300.0,85.6,762300.0,82.3,778400.0,84.1,aucun,2020-2021 (Pandémie),0,Ancienne méthodologie (2015-2021),17.0,116.47,76200.0,31.67
+2022,Alberta,"Total, 12 years and over",Both sexes,3406800.0,90.4,3328500.0,88.2,3371100.0,89.3,aucun,2022 et après (Post-COVID),1,Nouvelle méthodologie (2022+),14.8,120.04,84100.0,
+2022,British Columbia,"Total, 12 years and over",Both sexes,3857100.0,84.7,3736900.0,82.1,3798200.0,83.4,aucun,2022 et après (Post-COVID),1,Nouvelle méthodologie (2022+),19.68,140.38,74100.0,
+2022,Manitoba,"Total, 12 years and over",Both sexes,1006600.0,90.6,969200.0,87.2,986200.0,89.0,aucun,2022 et après (Post-COVID),1,Nouvelle méthodologie (2022+),16.71,111.07,70600.0,
+2022,New Brunswick,"Total, 12 years and over",Both sexes,624300.0,91.0,599700.0,87.3,614000.0,89.3,aucun,2022 et après (Post-COVID),1,Nouvelle méthodologie (2022+),22.89,138.96,63300.0,
+2022,Newfoundland and Labrador,"Total, 12 years and over",Both sexes,391400.0,84.5,364900.0,78.9,377900.0,81.9,aucun,2022 et après (Post-COVID),1,Nouvelle méthodologie (2022+),23.91,132.14,64500.0,
+2022,Nova Scotia,"Total, 12 years and over",Both sexes,753600.0,87.1,719200.0,83.0,734200.0,85.2,aucun,2022 et après (Post-COVID),1,Nouvelle méthodologie (2022+),21.99,131.44,61100.0,
+2022,Ontario,"Total, 12 years and over",Both sexes,11775200.0,91.0,11566200.0,89.4,11674100.0,90.2,aucun,2022 et après (Post-COVID),1,Nouvelle méthodologie (2022+),18.23,114.91,78100.0,
+2022,Prince Edward Island,"Total, 12 years and over",Both sexes,117700.0,81.1,101200.0,69.9,109600.0,75.9,aucun,2022 et après (Post-COVID),1,Nouvelle méthodologie (2022+),20.66,116.63,65800.0,
+2022,Quebec,"Total, 12 years and over",Both sexes,5910700.0,79.8,5739900.0,77.5,5817900.0,78.7,aucun,2022 et après (Post-COVID),1,Nouvelle méthodologie (2022+),20.62,132.05,68200.0,
+2022,Saskatchewan,"Total, 12 years and over",Both sexes,822600.0,87.1,777000.0,82.3,797500.0,84.9,aucun,2022 et après (Post-COVID),1,Nouvelle méthodologie (2022+),17.36,119.27,75900.0,
