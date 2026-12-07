@@ -1,0 +1,11 @@
+﻿Age group,Sex,val_percent,ci_low_percent,ci_high_percent,STATUS
+18 to 34 years,Males,70.6,68.4,72.7,aucun
+35 to 49 years,Males,80.2,78.5,81.8,aucun
+18 to 34 years,Females,84.1,82.4,85.6,aucun
+50 to 64 years,Males,86.6,85.1,88.0,aucun
+12 to 17 years,Males,87.5,85.4,89.4,aucun
+35 to 49 years,Females,90.2,89.0,91.3,aucun
+12 to 17 years,Females,91.0,89.0,92.8,aucun
+50 to 64 years,Females,91.8,90.9,92.7,aucun
+65 years and over,Males,92.1,91.2,92.9,aucun
+65 years and over,Females,93.4,92.8,94.1,aucun
