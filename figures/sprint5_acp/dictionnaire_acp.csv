@@ -1,0 +1,8 @@
+variable,role,definition
+GEO,Identifiant,Province
+REF_DATE,Identifiant,Année de référence
+12 to 17 years,Variable active,Taux d'accès des 12 à 17 ans
+18 to 34 years,Variable active,Taux d'accès des 18 à 34 ans
+35 to 49 years,Variable active,Taux d'accès des 35 à 49 ans
+50 to 64 years,Variable active,Taux d'accès des 50 à 64 ans
+65 years and over,Variable active,Taux d'accès des 65 ans et plus

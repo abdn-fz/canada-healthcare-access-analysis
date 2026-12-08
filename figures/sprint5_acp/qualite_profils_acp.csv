@@ -1,0 +1,81 @@
+GEO,REF_DATE,taux_manquant,taux_invalide,statut_restreint,ic_manquant,ic_incoherent,ic_large,atypique_iqr,exclure_principal
+Alberta,2015,False,False,False,False,False,False,False,False
+Alberta,2016,False,False,False,False,False,False,False,False
+Alberta,2017,False,False,False,False,False,False,False,False
+Alberta,2018,False,False,False,False,False,False,False,False
+Alberta,2019,False,False,False,False,False,False,False,False
+Alberta,2020,False,False,False,False,False,False,False,False
+Alberta,2021,False,False,False,False,False,False,False,False
+Alberta,2022,False,False,False,False,False,False,False,False
+British Columbia,2015,False,False,False,False,False,False,False,False
+British Columbia,2016,False,False,False,False,False,False,False,False
+British Columbia,2017,False,False,False,False,False,False,False,False
+British Columbia,2018,False,False,False,False,False,False,False,False
+British Columbia,2019,False,False,False,False,False,False,False,False
+British Columbia,2020,False,False,False,False,False,False,False,False
+British Columbia,2021,False,False,False,False,False,False,False,False
+British Columbia,2022,False,False,False,False,False,False,False,False
+Manitoba,2015,False,False,False,False,False,False,False,False
+Manitoba,2016,False,False,False,False,False,False,False,False
+Manitoba,2017,False,False,False,False,False,False,False,False
+Manitoba,2018,False,False,False,False,False,False,False,False
+Manitoba,2019,False,False,False,False,False,False,False,False
+Manitoba,2020,False,False,False,False,False,True,False,False
+Manitoba,2021,False,False,False,False,False,False,False,False
+Manitoba,2022,False,False,False,False,False,False,False,False
+New Brunswick,2015,False,False,False,False,False,False,False,False
+New Brunswick,2016,False,False,False,False,False,False,False,False
+New Brunswick,2017,False,False,False,False,False,False,False,False
+New Brunswick,2018,False,False,False,False,False,False,False,False
+New Brunswick,2019,False,False,False,False,False,False,False,False
+New Brunswick,2020,False,False,False,False,False,True,False,False
+New Brunswick,2021,False,False,False,False,False,True,False,False
+New Brunswick,2022,False,False,False,False,False,False,False,False
+Newfoundland and Labrador,2015,False,False,False,False,False,False,False,False
+Newfoundland and Labrador,2016,False,False,False,False,False,False,False,False
+Newfoundland and Labrador,2017,False,False,False,False,False,False,False,False
+Newfoundland and Labrador,2018,False,False,False,False,False,False,False,False
+Newfoundland and Labrador,2019,False,False,False,False,False,False,False,False
+Newfoundland and Labrador,2020,False,False,False,False,False,True,False,False
+Newfoundland and Labrador,2021,False,False,False,False,False,False,False,False
+Newfoundland and Labrador,2022,False,False,True,False,False,False,True,True
+Nova Scotia,2015,False,False,False,False,False,False,False,False
+Nova Scotia,2016,False,False,False,False,False,False,False,False
+Nova Scotia,2017,False,False,False,False,False,False,False,False
+Nova Scotia,2018,False,False,False,False,False,False,False,False
+Nova Scotia,2019,False,False,False,False,False,False,False,False
+Nova Scotia,2020,False,False,False,False,False,True,False,False
+Nova Scotia,2021,False,False,False,False,False,False,False,False
+Nova Scotia,2022,False,False,False,False,False,False,False,False
+Ontario,2015,False,False,False,False,False,False,False,False
+Ontario,2016,False,False,False,False,False,False,False,False
+Ontario,2017,False,False,False,False,False,False,False,False
+Ontario,2018,False,False,False,False,False,False,False,False
+Ontario,2019,False,False,False,False,False,False,False,False
+Ontario,2020,False,False,False,False,False,False,False,False
+Ontario,2021,False,False,False,False,False,False,False,False
+Ontario,2022,False,False,False,False,False,False,False,False
+Prince Edward Island,2015,False,False,False,False,False,True,False,False
+Prince Edward Island,2016,False,False,False,False,False,False,False,False
+Prince Edward Island,2017,False,False,False,False,False,True,False,False
+Prince Edward Island,2018,False,False,False,False,False,True,True,False
+Prince Edward Island,2019,False,False,False,False,False,True,False,False
+Prince Edward Island,2020,False,False,False,False,False,True,False,False
+Prince Edward Island,2021,False,False,False,False,False,True,False,False
+Prince Edward Island,2022,True,False,True,True,False,True,True,True
+Quebec,2015,False,False,False,False,False,False,True,False
+Quebec,2016,False,False,False,False,False,False,True,False
+Quebec,2017,False,False,False,False,False,False,False,False
+Quebec,2018,False,False,False,False,False,False,False,False
+Quebec,2019,False,False,False,False,False,False,False,False
+Quebec,2020,False,False,False,False,False,False,False,False
+Quebec,2021,False,False,False,False,False,False,False,False
+Quebec,2022,False,False,False,False,False,False,False,False
+Saskatchewan,2015,False,False,False,False,False,True,False,False
+Saskatchewan,2016,False,False,False,False,False,False,False,False
+Saskatchewan,2017,False,False,False,False,False,False,False,False
+Saskatchewan,2018,False,False,False,False,False,False,False,False
+Saskatchewan,2019,False,False,False,False,False,True,False,False
+Saskatchewan,2020,False,False,False,False,False,True,False,False
+Saskatchewan,2021,False,False,False,False,False,True,False,False
+Saskatchewan,2022,False,False,False,False,False,False,False,False
