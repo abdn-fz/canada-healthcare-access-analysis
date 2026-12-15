@@ -1,0 +1,8 @@
+﻿,Indicateur,Valeur
+0,Nombre de provinces,10.0
+1,Nombre de profils,3.0
+2,Variance expliquée par PC1 (%),72.0115494212197
+3,Variance expliquée par PC2 (%),11.370635854099946
+4,Variance cumulée PC1-PC2 (%),83.38218527531964
+5,Silhouette moyenne,0.4897926340326305
+6,ARI stabilité globale,0.7633705271258177
